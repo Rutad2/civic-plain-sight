@@ -100,6 +100,8 @@ li { margin-bottom: 6px; }
   padding: 10px 14px;
 }
 
+.source-note a { font-weight: 400; }
+
 .source-note {
   font-size: 0.875rem;
   color: var(--muted);
@@ -146,6 +148,17 @@ li { margin-bottom: 6px; }
 }
 .actor + .actor { margin-top: 10px; }
 .actor h3 { margin-top: 8px; }
+
+/* Bold "Job:" label at the top of each box on screen 2 */
+.role-tag {
+  display: inline-block;
+  margin: 0 0 4px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #e8eef7;
+  font-size: 0.95rem;
+}
+.role-fix { background: #fdf3ec; }
 
 /* ===== Screen 3: the tracker ===== */
 .tracker {
@@ -205,6 +218,22 @@ li { margin-bottom: 6px; }
 }
 .compare-box + .compare-box { border-color: var(--orange); }
 .compare-box h3 { font-size: 1rem; overflow-wrap: break-word; hyphens: auto; }
+
+/* ===== Screen 5: official tracking button ===== */
+.official-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 10px 16px;
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--blue);
+  text-decoration: none;
+  text-align: center;
+}
+.small-note { font-size: 0.9rem; color: var(--muted); margin-top: 6px; }
 
 /* ===== Sources ===== */
 .sources li { margin-bottom: 10px; overflow-wrap: anywhere; }
