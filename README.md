@@ -13,5 +13,10 @@ Files:
 - style.css – colors, layout, button sizes
 - script.js – the "Follow a bench report" step-by-step tracker
   (if JavaScript is off, all 5 steps still show as a list)
+  
+Credits and AI Use
+- Font: Atkinson Hyperlegible (Google Fonts).
+- Information: Official San Francisco 311 sources and ABC7 News. Full sources are listed on the website.
+- AI: I used Claude to help write the HTML, CSS, and JavaScript,
 
 Student project for AVT Mobile Web Applications. Not an official City of San Francisco website.
