@@ -160,6 +160,18 @@ li { margin-bottom: 6px; }
 }
 .role-fix { background: #fdf3ec; }
 
+/* "Made-up example" label above the tracker */
+.example-tag {
+  display: inline-block;
+  margin: 0;
+  padding: 3px 10px;
+  border: 2px dashed var(--muted);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
 /* ===== Screen 3: the tracker ===== */
 .tracker {
   border: 2px solid var(--blue);
